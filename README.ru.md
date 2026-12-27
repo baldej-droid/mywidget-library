@@ -18,6 +18,9 @@
 | --- | --- | --- |
 | Демо API 1.0.1 | [Установочный ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/demo-1.0.1.zip) | Меню, память сеанса, сохранение JSON, RU/EN, изображения, уведомления, окно и завершение |
 | Кость 1.1.3 | [Установочный ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/dice-1.1.3.zip) | Монетка d2 и d4/d6/d8/d10/d12/d20/d100; углублённые цифры, фаски и анимация броска |
+| Alicia Solid 1.0.3 | [Установочный ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/alicia-solid-1.0.3.zip) | Анимированный 3D-персонаж с выбором позы и выражения лица. |
+| Прицел 1.0.4 | [Установочный ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/crosshair-1.0.4.zip) | Настройте стиль, цвет и обводку прицела или выберите своё изображение. |
+| GIF-плеер 1.1.1 | [Установочный ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/gif-player-1.1.1.zip) | GIF, видео и изображения поверх приложений. Зацикленное видео без звука и удаление фона по цвету. |
 
 <img src="assets/demo/avatar.png" width="130" alt="Аватар демо API"> <img src="assets/dice/avatar.png" width="130" alt="Аватар кости">
 

@@ -75,6 +75,9 @@ try {
             }
         }
     }
+    # Keep packaged widgets that are not built from the demo and dice projects.
+    $existing = Get-Content "$libraryRoot/catalog.json" -Raw -Encoding utf8 | ConvertFrom-Json
+    $catalogItems = @($catalogItems) + @($existing.widgets | Where-Object { $_.magicId -notin @($catalogItems.magicId) })
     [ordered]@{schemaVersion=1; widgets=@($catalogItems)} | ConvertTo-Json -Depth 8 | Set-Content "$libraryRoot/catalog.json" -Encoding utf8
 } finally {
     $env:TEMP = $previousTemp

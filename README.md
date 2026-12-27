@@ -18,6 +18,9 @@ Installable widgets and working Godot examples for MyWidget. Installation packag
 | --- | --- | --- |
 | API Demo 1.0.1 | [Install ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/demo-1.0.1.zip) | Menus, session memory, saved JSON, RU/EN, media, notifications, window controls, and shutdown |
 | Dice 1.1.3 | [Install ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/dice-1.1.3.zip) | d2 coin and d4/d6/d8/d10/d12/d20/d100; engraved numbers, beveled edges, animated rolls |
+| Alicia Solid 1.0.3 | [Install ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/alicia-solid-1.0.3.zip) | An animated 3D companion with poses and facial expressions. |
+| Crosshair 1.0.4 | [Install ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/crosshair-1.0.4.zip) | Customize the crosshair style, color and outline or use your own image. |
+| GIF Player 1.1.1 | [Install ZIP](https://github.com/baldej-droid/mywidget-library/releases/download/library-v1/gif-player-1.1.1.zip) | Play GIFs, muted looping videos and images over your apps. Remove a background by color. |
 
 <img src="assets/demo/avatar.png" width="130" alt="API Demo icon"> <img src="assets/dice/avatar.png" width="130" alt="Dice icon">
 
